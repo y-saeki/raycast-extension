@@ -10,6 +10,11 @@ updates:
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
     groups:
+      # Vitest's packages pin each other as exact peers, so they only install when bumped together.
+      vitest:
+        patterns:
+          - "vitest"
+          - "@vitest/*"
       # Patch and minor bumps land as one PR so routine updates do not flood the queue.
       minor-and-patch:
         update-types:
