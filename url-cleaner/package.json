@@ -37,16 +37,16 @@
     }
   ],
   "dependencies": {
-    "@raycast/api": "^2.13.1",
+    "@raycast/api": "^2.15.1",
     "@raycast/utils": "^2.3.3"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.0.4",
     "@types/node": "22.20.7",
-    "@types/react": "19.3.2",
+    "@types/react": "19.3.3",
     "@vitest/coverage-v8": "^5.1.2",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "typescript": "^5.4.5",
     "vitest": "^5.1.2"
   },
